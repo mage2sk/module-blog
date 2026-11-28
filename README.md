@@ -6,6 +6,8 @@ The storefront uses one set of `.phtml` templates styled by a plain CSS file (`v
 
 Product page: [kishansavaliya.com/magento-2-blog.html](https://kishansavaliya.com/magento-2-blog.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - **Posts** with title, URL key, short description, WYSIWYG content, featured image and alt text, status (`draft`, `scheduled`, `published`, `archived`), publish date, featured flag, per-post comment and table-of-contents toggles, layout template, sort order, author, and SEO fields (meta title, meta description, meta keywords, meta robots, canonical URL, OG image), plus a TL;DR summary and a citation list (JSON).
