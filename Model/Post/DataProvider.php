@@ -47,7 +47,7 @@ class DataProvider extends AbstractDataProvider
         if (!empty($persisted)) {
             $current = (array)current($this->loadedData);
             $merged = array_merge($current, (array)$persisted);
-            $key = $current['post_id'] ?? null;
+            $key = $current['post_id'] ?? '';
             $this->loadedData[$key] = $merged;
             $this->dataPersistor->clear('panth_blog_post');
         }

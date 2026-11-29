@@ -147,7 +147,6 @@ class NotifyIndexNow
 
         $response = curl_exec($ch);
         $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
-        curl_close($ch);
 
         return $response !== false && $code >= 200 && $code < 300;
     }
