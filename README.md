@@ -307,6 +307,10 @@ The module has no uninstall routine. The `panth_blog_*` tables listed above, the
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-blog/issues](https://github.com/mage2sk/module-blog/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 See [USER_GUIDE.md](USER_GUIDE.md).
