@@ -303,7 +303,7 @@ The module has no uninstall routine. The `panth_blog_*` tables listed above, the
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-blog.html](https://kishansavaliya.com/magento-2-blog.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-blog/issues](https://github.com/mage2sk/module-blog/issues)
 
